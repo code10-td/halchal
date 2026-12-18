@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827"><meta name="description" content="A little private corner to catch up with your friends.">
+  <title>Halchal — your little corner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient a1"></div><div class="ambient a2"></div>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark">h</span><span>halchal<span class="dot">.</span></span></a><div class="top-right"><span class="secure-dot"></span><span>Just between friends</span></div></header>
+  <main>
+    <section id="home" class="hero-wrap">
+      <div class="hero-copy"><div class="eyebrow"><span class="sparkle">✳</span> YOUR PEOPLE, YOUR SPACE</div><h1>A little less<br><span>distance.</span></h1><p class="lead">A private little corner to catch up, laugh, and share the small things. No public profiles. No phone numbers. Just your people.</p>
+        <div class="actions"><button id="createBtn" class="btn primary">Create a private chat <span>↗</span></button><button id="joinToggle" class="btn secondary">I have an invite code</button></div>
+        <div id="joinPanel" class="join-panel hidden"><label for="inviteCode">YOUR FRIEND'S INVITE CODE</label><div class="join-row"><input id="inviteCode" maxlength="8" placeholder="e.g. A7K2P9QX" autocomplete="off"><button id="joinBtn" class="btn primary small">Join</button></div></div>
+        <div class="tiny-note"><span>✦</span> Private by invite · Up to two friends</div>
+      </div>
+      <div class="visual-card"><div class="visual-glow"></div><div class="chat-window"><div class="window-head"><div class="window-dots"><i></i><i></i><i></i></div><span>your little corner</span><span class="lock">⌑</span></div><div class="fake-chat"><div class="day-pill">TODAY, JUST NOW</div><div class="bubble left"><span class="bubble-name">Mira</span> you will not believe what happened 😭</div><div class="bubble right">okay wait i'm listening 👀</div><div class="bubble left">I saved you the last piece of cake 🍰</div><div class="typing"><b></b><b></b><b></b><span>someone is typing</span></div></div><div class="fake-input">A little message... <span>➤</span></div></div><div class="sticker s1">♡</div><div class="sticker s2">✳</div><div class="floating-note">good conversations<br>live here <span>↗</span></div></div>
+    </section>
+    <section class="bottom-strip"><div><span class="strip-icon">01</span><strong>Make a room</strong><small>Get a one-time invite code.</small></div><div><span class="strip-icon">02</span><strong>Send it privately</strong><small>Share the code with one friend.</small></div><div><span class="strip-icon">03</span><strong>Catch up</strong><small>That's it. You're together.</small></div></section>
+  </main>
+  <section id="nameModal" class="modal hidden"><div class="modal-card"><button class="close" id="closeModal">×</button><div class="eyebrow">ONE QUICK THING</div><h2>What should we call you?</h2><p>Your first name or a nickname is perfect.</p><input id="displayName" maxlength="24" placeholder="Your name" autocomplete="nickname"><button id="continueBtn" class="btn primary full">Continue <span>↗</span></button></div></section>
+  <section id="chatScreen" class="chat-screen hidden"><div class="chat-top"><a class="brand" href="/"><span class="brand-mark">h</span><span>halchal<span class="dot">.</span></span></a><div class="room-status"><span class="secure-dot"></span><span id="roomStatus">Private room</span></div><div class="chat-actions"><button id="reportBtn" class="leave-btn">Report</button><button id="blockBtn" class="leave-btn">Block</button><button id="leaveBtn" class="leave-btn">Leave chat ↗</button></div></div><div class="chat-layout"><aside class="chat-side"><div class="side-label">YOUR PRIVATE SPACE</div><h2>Good to<br>see you<span class="dot">.</span></h2><p>Some conversations just feel like home.</p><div class="invite-card"><span class="side-label">YOUR INVITE CODE</span><div id="myCode" class="code">--------</div><button id="copyCode" class="copy-btn">Copy code ⧉</button><small>Share it with one friend. Expires in 10 minutes.</small></div><div class="members"><span class="side-label">IN THIS ROOM</span><div id="memberList"></div></div><div class="side-bottom">✳ Made for meaningful little moments.</div></aside><section class="messages-panel"><div id="messages" class="messages"><div class="welcome-message"><div class="welcome-icon">✳</div><h3>Your space is ready.</h3><p>Say hello. The best conversations start somewhere.</p></div></div><div id="typingLine" class="typing-line"></div><form id="messageForm" class="message-form"><input id="messageInput" maxlength="1500" placeholder="Write a little something..." autocomplete="off"><button aria-label="Send message" type="submit">➤</button></form><div class="chat-foot">Be kind. This space is just for the two of you.</div></section></div></section>
+  <div id="toast" class="toast"></div>
+  <script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
